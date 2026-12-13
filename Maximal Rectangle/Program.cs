@@ -28,7 +28,6 @@ public class Solution
 
         for (int r = 0; r < rows; r++)
         {
-            // Build histogram heights for the current row
             for (int c = 0; c < cols; c++)
             {
                 heights[c] = matrix[r][c] == '1'
@@ -36,7 +35,6 @@ public class Solution
                     : 0;
             }
 
-            // Find largest rectangle in histogram
             Stack<int> stack = new Stack<int>();
 
             for (int c = 0; c <= cols; c++)
